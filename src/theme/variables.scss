@@ -1,2 +1,19 @@
-// For information on how to create your own theme, please refer to:
-// https://ionicframework.com/docs/theming/
+:root {
+
+  /** primary (ANTES AZUL → AHORA MORADO) **/
+  --ion-color-primary: #6a0dad;
+  --ion-color-primary-rgb: 106,13,173;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255,255,255;
+  --ion-color-primary-shade: #5d0c98;
+  --ion-color-primary-tint: #7a26b8;
+
+  /** secondary **/
+  --ion-color-secondary: #6a0dad;
+  --ion-color-secondary-rgb: 106,13,173;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255,255,255;
+  --ion-color-secondary-shade: #5d0c98;
+  --ion-color-secondary-tint: #7a26b8;
+
+}
